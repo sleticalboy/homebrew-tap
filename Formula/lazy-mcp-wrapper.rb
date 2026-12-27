@@ -1,22 +1,22 @@
 class LazyMcpWrapper < Formula
   desc "Lightweight lazy stdio MCP proxy and shared daemon"
   homepage "https://github.com/sleticalboy/lazy-mcp-wrapper"
-  version "0.5.4"
+  version "0.5.5"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/sleticalboy/lazy-mcp-wrapper/releases/download/v0.5.4/lazy-mcp-wrapper-darwin-arm64.tar.gz"
-      sha256 "0178c50371dabbc110b8b19d48c8c64efc524f895c09fcdd44ab2399cd3e40a8"
+      url "https://github.com/sleticalboy/lazy-mcp-wrapper/releases/download/v0.5.5/lazy-mcp-wrapper-darwin-arm64.tar.gz"
+      sha256 "5c4395a5f09c02d33749e6909a1169e37838bc96b22630fd4d66bedabe341baa"
     else
-      url "https://github.com/sleticalboy/lazy-mcp-wrapper/releases/download/v0.5.4/lazy-mcp-wrapper-darwin-amd64.tar.gz"
-      sha256 "b31ce7e8489a6ddc54e9f991e0afcd67ee1e30c4ea9d832babae2f1c297772ad"
+      url "https://github.com/sleticalboy/lazy-mcp-wrapper/releases/download/v0.5.5/lazy-mcp-wrapper-darwin-amd64.tar.gz"
+      sha256 "68c1165fbd34897e8dcac70e7fe173086410bfd3dfc2e86668fa8c65fe0ba5c6"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/sleticalboy/lazy-mcp-wrapper/releases/download/v0.5.4/lazy-mcp-wrapper-linux-amd64.tar.gz"
-      sha256 "a921cabefac1897dda1c5830fcb88c3fd71771a186067e5a9c01a2a4c4581ecf"
+      url "https://github.com/sleticalboy/lazy-mcp-wrapper/releases/download/v0.5.5/lazy-mcp-wrapper-linux-amd64.tar.gz"
+      sha256 "9039b6a66a9958f36840cc471b0f438d3cccefa727756c8141e61abe1a1c8cbf"
     end
   end
 
